@@ -14,7 +14,7 @@ const projects = [
       "Coordinated UI/UX improvements, API integrations, and responsive layouts to optimize usability on both desktop and mobile devices.",
     ],
     link: "#",
-    github: "#",
+    github: "https://github.com/imam-haris/Cognicall",
   },
   {
     title: "IITBHU MUN Website | Web Development",
@@ -27,7 +27,7 @@ const projects = [
       "Coordinated with content and design teams to align the UI/UX with brand guidelines and real-time updates.",
     ],
     link: "https://iitbhumun.com/",
-    github: "#",
+    github: "https://github.com/imam-haris/iitv-mun",
   },
 ];
 
